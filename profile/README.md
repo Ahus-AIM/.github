@@ -2,5 +2,6 @@
 
 Open-source research from ai² at Akershus University Hospital.
 
-| [ahus-ai.no](https://ahus-ai.no) | [Hugging Face](https://huggingface.co/Ahus-AIM) | [LinkedIn](https://www.linkedin.com/company/ahus-ai) |
-| :-: | :-: | :-: |
+- [ahus-ai.no](https://ahus-ai.no)
+- [Hugging Face](https://huggingface.co/Ahus-AIM)
+- [LinkedIn](https://www.linkedin.com/company/ahus-ai)
